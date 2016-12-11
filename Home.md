@@ -15,6 +15,11 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 ## Samples
 
 * [Accessibility for clients behind NAT, Firewall and proxy](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Accessibility%20for%20clients%20behind%20NAT%2C%20Firewall%20and%20proxy) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Accessibility%20for%20clients%20behind%20NAT%2C%20Firewall%20and%20proxy/Description.pdf))
+* [Broadcast Engine](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Broadcast%20Engine) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Broadcast%20Engine/Description.pdf))
+* [Guaranteed call timeout](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Guaranteed%20call%20timeout) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Guaranteed%20call%20timeout/Description.pdf))
+* [IP Multicast](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/IP%20Multicast) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/IP%20Multicast/Description.pdf))
+* [Non-blocking calls](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Non-blocking%20calls) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Non-blocking%20calls/Description.pdf))
+* [Security Session Demo](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO/Description.pdf))
 
 ## CHM downloads
 * [GenuineChannels API Reference](https://github.com/zyanfx/GenuineChannels/raw/master/Genuine%20Channels/GenuineChannelsReference.chm)
