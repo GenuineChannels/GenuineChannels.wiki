@@ -3,4 +3,4 @@
 * [Debugging Guide](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/Debugging%20Guide.pdf)
 
 ## Download CHM files
-* [GenuineChannels API Reference](https://github.com/zyanfx/GenuineChannels/raw/master/Genuine%20Channels/GenuineChannelsReference.chm)
+* [GenuineChannels API](https://github.com/zyanfx/GenuineChannels/raw/master/Genuine%20Channels/GenuineChannelsReference.chm)
