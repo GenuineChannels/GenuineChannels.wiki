@@ -23,4 +23,4 @@ Genuine Channels use the only connection from the client to the server. There is
 * Automatic ping to check TCP connection if connection has not been used for (by default) 120 seconds. 
 * Detailed logging system that receives all events and can save even the entire incoming and outcoming TCP streams as well as exceptions, stack traces and object’s guids. You can write your own logger and attach it to the system. 
 
-Dmitry Belikov
+[Dmitry Belikov](http://forums.codeguru.com/showthread.php?226960-Bidirectional-TCP-Genuine-Channels-are-Available)
