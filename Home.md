@@ -14,6 +14,7 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 ## Samples
 
+* [Minimal Hello World application using programmatic configuration](https://gist.github.com/yallie/483f5773ef2372a3cc493a2b3a43a9e2)
 * [Accessibility for clients behind NAT, Firewall and proxy](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Accessibility%20for%20clients%20behind%20NAT%2C%20Firewall%20and%20proxy) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Accessibility%20for%20clients%20behind%20NAT%2C%20Firewall%20and%20proxy/Description.pdf))
 * [Broadcast Engine](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Broadcast%20Engine) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Broadcast%20Engine/Description.pdf))
 * [Guaranteed call timeout](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Guaranteed%20call%20timeout) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Guaranteed%20call%20timeout/Description.pdf))
