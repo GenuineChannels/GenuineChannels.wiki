@@ -23,7 +23,7 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 * [Non-blocking calls](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Non-blocking%20calls) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Non-blocking%20calls/Description.pdf))
 * [Security Session Demo](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO/Description.pdf))
 
-## Knownledge base
+## Knowledge base
 
 * [Minimal Hello World application using programmatic configuration](https://gist.github.com/yallie/483f5773ef2372a3cc493a2b3a43a9e2)
 * [Using the SharedMemory Channel with Windows Vista and above](https://github.com/zyanfx/GenuineChannels/wiki/Using-the-SharedMemory-Channel-with-Windows-Vista-and-above)
