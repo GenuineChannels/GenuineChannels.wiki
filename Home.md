@@ -11,9 +11,7 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 ## Getting started
 * [Programming Guide](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/Programming%20Guide.pdf)
 * [Debugging Guide](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/Debugging%20Guide.pdf)
-
-## CHM downloads
-* [GenuineChannels API Reference](https://github.com/zyanfx/GenuineChannels/raw/master/Genuine%20Channels/GenuineChannelsReference.chm)
+* [Download GenuineChannels API Reference (CHM)](https://github.com/zyanfx/GenuineChannels/raw/master/Genuine%20Channels/GenuineChannelsReference.chm)
 
 ## Samples
 
