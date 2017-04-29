@@ -106,7 +106,7 @@ Do you think it's a good idea to spend your time writing and supporting two inte
 
 ## Using the code (the second solution)
 
-Let's do the same with [Genuine Channels]() now. And consider the difference!
+Let's do the same with [Genuine Channels](https://www.nuget.org/packages/GenuineChannels/) now. And consider the difference!
 
 Known layer contains the only one interface containing a declaration of the operation. It receives necessary parameters and return a result.
 
