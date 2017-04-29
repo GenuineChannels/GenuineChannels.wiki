@@ -37,5 +37,7 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 ### Basic Design
 
-* [Pure Interface-Based Approach](Pure-Interface-Based-Approach) by D. Belikov
+* [How to trace the client](How-to-trace-the-client) by D. Belikov
 * [.NET Remoting — Events. Events? Events!](.NET-Remoting-Events) by D. Belikov
+* [IP Multicasting](IP-Multicasting) by D. Belikov
+* [Pure Interface-Based Approach](Pure-Interface-Based-Approach) by D. Belikov
