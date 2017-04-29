@@ -28,9 +28,14 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 * [Non-blocking calls](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Non-blocking%20calls) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Non-blocking%20calls/Description.pdf))
 * [Security Session Demo](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO/Description.pdf))
 
-## Knowledge base
+## Articles
+
+### Solutions
+
+* [.NET Remoting — Long-duration invocations](Long-duration-invocations) by D. Belikov
+* [Using the SharedMemory Channel with Windows Vista and above](SharedMemory-Channel) by H. Krause
+
+### Basic Design
 
 * [Pure Interface-Based Approach](Pure-Interface-Based-Approach) by D. Belikov
-* [.NET Remoting — Long-duration invocations](Long-duration-invocations) by D. Belikov
 * [.NET Remoting — Events. Events? Events!](.NET-Remoting-Events) by D. Belikov
-* [Using the SharedMemory Channel with Windows Vista and above](SharedMemory-Channel) by H. Krause
