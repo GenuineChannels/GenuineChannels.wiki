@@ -1,3 +1,4 @@
+Interface-based approach has several significant benefits in comparison with soapsuds and late-bound hook approaches. 
 By [Dmitry Belikov](http://web.archive.org/web/20050213102043/http://www.genuinechannels.com:80/Content.aspx?id=28&type=1)
 
 When several people want to speak to each other, they should find the common language. Otherwise they will probably never reach an understanding. In exactly the same way you should design a language that will be used by your .NET Remoting applications. You should design the rules, this is the main rule!
