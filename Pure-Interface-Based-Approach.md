@@ -13,7 +13,7 @@ Reading “Client-Server Solution based on Genuine Channels Technology Descripti
 
 ## Well-known layer
 
-In my example (open the Server\Server.sln solution file) the well-known layer contains only interfaces. I would recommend to have only abstract classes, delegates and entity classes there.
+In [my example](samples/PureInterfaces.zip) (open the Server\Server.sln solution file) the well-known layer contains only interfaces. I would recommend to have only abstract classes, delegates and entity classes there.
 
 This snippet shows the entire well-known layer for my simple chat sample. I declared only interfaces.
 
@@ -194,7 +194,7 @@ If you think that you get the idea, now you should be able to implement the same
 
 ## Further development
 
-The ready-made sample is here.
+The ready-made sample is [here](samples/PureInterfaces2.zip).
 
 Looking through the well-known layer, you can notice that the ChatServer.EnterToChatRoom method does not require a client's receiver anymore.
 
