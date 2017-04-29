@@ -30,5 +30,5 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 ## Knowledge base
 
-* [Minimal Hello World application using programmatic configuration](https://gist.github.com/yallie/483f5773ef2372a3cc493a2b3a43a9e2)
+* [.NET Remoting — Events. Events? Events!](https://github.com/zyanfx/GenuineChannels/wiki/.NET-Remoting-%E2%80%94-Events.-Events%3F-Events!)
 * [Using the SharedMemory Channel with Windows Vista and above](https://github.com/zyanfx/GenuineChannels/wiki/Using-the-SharedMemory-Channel-with-Windows-Vista-and-above)
