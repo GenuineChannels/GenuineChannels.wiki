@@ -1,5 +1,5 @@
 # .NET Remoting — Long-duration invocations
-By [Dmitry Belikov](https://www.codeproject.com/Articles/5162/NET-Remoting-Long-duration-invocations?msg=5391100#_comments)
+By [Dmitry Belikov](https://www.codeproject.com/Articles/5162/NET-Remoting-Long-duration-invocations)
 
 ## Introduction
 
