@@ -30,6 +30,6 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 ## Knowledge base
 
-* [.NET Remoting — Events. Events? Events!](.NET-Remoting-Events)
 * [.NET Remoting — Long-duration invocations](Long-duration-invocations)
+* [.NET Remoting — Events. Events? Events!](.NET-Remoting-Events)
 * [Using the SharedMemory Channel with Windows Vista and above](https://github.com/zyanfx/GenuineChannels/wiki/Using-the-SharedMemory-Channel-with-Windows-Vista-and-above)
