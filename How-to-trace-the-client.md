@@ -1,0 +1,1 @@
+You can intercept connection established or connection closed events. But how to interlink them with your application?
