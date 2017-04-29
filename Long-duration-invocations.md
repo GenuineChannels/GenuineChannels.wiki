@@ -8,7 +8,7 @@ Sometimes the server needs to perform lengthy calculations in reply to the clien
 1. Your server can meet `ThreadPool` limitations. In this case all .NET Remoting stuff and all things dependant on this will just stop working.
 2. You should apply a reasonable time-out on the client side.
 3. Do not forget about sponsorship. Client should hold on the server business object as well as server may want to attach a sponsor to client’s object. Actually such things depend on design, so we will not consider them in this article.
-4. A progress bar usually is not a problem at all. ~~See this article for the sample.~~
+4. A progress bar usually is not a problem at all. ~~See this article for the sample.~~ (dead link)
 
 Generally our plans can look so: we initiate an action sending to the server our request. Server receives it and runs a lengthy process in the dedicated background thread to avoid and `ThreadPool`-related problems. We will need to receive a result from that thread, so we provide our callback to receive a result.
 
