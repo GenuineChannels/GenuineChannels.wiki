@@ -200,7 +200,7 @@ If you think that you get the idea, now you should be able to implement the same
 
 The ready-made sample is [here](samples/PureInterfaces2.zip).
 
-Looking through the well-known layer, you can notice that the ChatServer.EnterToChatRoom method does not require a client's receiver anymore.
+Looking through the well-known layer, you can notice that the `ChatServer.EnterToChatRoom` method does not require a client's receiver anymore.
 
 ```c#
 /// <summary>
