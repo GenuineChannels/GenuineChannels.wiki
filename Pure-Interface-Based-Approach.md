@@ -187,10 +187,12 @@ RemotingServices.Marshal(new ChatServer(), "ChatServer.rem");
 ```
 4. The client knows exactly what kind of business object it needs. The client can download the latest version of the known layer dll at run-time. So the client just requests a factory object and then provides all the necessary information to obtain a business object: 
 ```c#
-IChatServer iChatServer = (IChatServer)Activator.GetObject(typeof(IChatRoom),
+IChatServer iChatServer = (IChatServer)
+        Activator.GetObject(typeof(IChatRoom),
         "gtcp://127.0.0.1:8737/ChatServer.rem");`
 
-ChatClient.IChatRoom = iChatServer.EnterToChatRoom(ChatClient.Instance, ChatClient.Nickname);
+ChatClient.IChatRoom = iChatServer.EnterToChatRoom
+        (ChatClient.Instance, ChatClient.Nickname);
 ```
 If you think that you get the idea, now you should be able to implement the same chat application without receiving a client’s MBR object implementing the `IMessageReceiver` interface for the callback. Try to elaborate this. Genuine Channels implements bidirectional link. And you are able to get the Genuine Channels URI of the remote host and use it to build the path to the remote MBR without requesting it directly.
 
