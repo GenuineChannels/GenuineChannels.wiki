@@ -280,12 +280,12 @@ The server uses Client Session for keeping the client name. Client Session is av
 
 ## Summary
 
-1. Encapsulation.
+1. Encapsulation.  
 The interface approach completely solves this problem and allows you to change the implementation almost without affecting the other side. At least until you do not change the well-known layer and call conditions.
-2. Inheritance. 
+2. Inheritance.  
 Almost boundless freedom as soon as you will be able to upload the latest version of the well-known layer automatically.
-3. Polymorphism. 
+3. Polymorphism.  
 The pure interface-based approach allows you to have minimum and limited set of agreements that potentially describes an unlimited number of relations.
-4. Versioning. 
+4. Versioning.  
 Extend your interfaces inheriting them from the previous one. Or declare a new interface and implement both of them (previous and new) in one class.
 
