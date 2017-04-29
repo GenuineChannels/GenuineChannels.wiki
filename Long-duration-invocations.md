@@ -148,5 +148,5 @@ If you do not want to hold on client's thread, make an asynchronous call within 
 
 ## References
 
-1. [The original article at CodeProject](https://www.codeproject.com/Articles/5162/NET-Remoting-Long-duration-invocations?msg=5391100#_comments)
+1. [The original article at CodeProject](https://www.codeproject.com/Articles/5162/NET-Remoting-Long-duration-invocations)
 2. [GenuineChannels NuGet package](https://www.nuget.org/packages/GenuineChannels/)
