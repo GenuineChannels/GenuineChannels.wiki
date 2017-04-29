@@ -189,7 +189,7 @@ RemotingServices.Marshal(new ChatServer(), "ChatServer.rem");
 ```c#
 IChatServer iChatServer = (IChatServer)
         Activator.GetObject(typeof(IChatRoom),
-        "gtcp://127.0.0.1:8737/ChatServer.rem");`
+        "gtcp://127.0.0.1:8737/ChatServer.rem");
 
 ChatClient.IChatRoom = iChatServer.EnterToChatRoom
         (ChatClient.Instance, ChatClient.Nickname);
