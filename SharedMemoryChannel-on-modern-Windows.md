@@ -1,3 +1,6 @@
+# Using the SharedMemory Channel with Windows Vista and above
+By [Henning Krause](http://www.infinitec.de/post/2006/11/01/Using-the-GenuineChannels-SharedMemory-Channel-with-Windows-Vista.aspx)
+
 If you are using the shared memory remoting channel from GenuineChannels under Vista, you can quickly become a victim of a new security feature of Windows Vista: Global objects (a Mutex in the global namespace, for example) can only be created in session 0 - and with Vista, only services run in session 0.
 
 The GenuineChannels SharedMemoryChannel creates a global mutex by default, and will fail with with this error message:
@@ -25,5 +28,3 @@ To force the channel to create session-local objects only, add the following pro
 ```c#
     properties["smsessionlocal"] = true;
 ```
-
-Posted by [Henning Krause](http://www.infinitec.de/post/2006/11/01/Using-the-GenuineChannels-SharedMemory-Channel-with-Windows-Vista.aspx)
