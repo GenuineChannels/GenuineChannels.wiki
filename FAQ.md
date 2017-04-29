@@ -1,7 +1,9 @@
 By [Dmitry Belikov](http://web.archive.org/web/20050213103031/http://www.genuinechannels.com:80/Content.aspx?id=41&type=1)
-
 # License
 
+The license is MIT.
+
+<!---
 ## What is your license policy?
 
 Genuine Channels is distributed according to per-developer license policy. In accordance with it you should buy as many licenses as many developers will use Genuine Channels. Number of end users and installations is unlimited. You can distribute Genuine Channels binaries as a part of the commercial product only if your product is not competitor for Genuine Channels Product itself. 
@@ -32,7 +34,7 @@ Genuine Channels support Framework 1.1 with two notices:
 The problem here is that you can easily set it to off using text .config file. But it’s very hard to make it programmatically.
 Several of my customers had problems with it, so I finally decided to ignore this value since nobody wants having it on!
 2. BinaryServerFormatter sink always have property typeFilterLevel=”Full” by default. 
-
+--->
 # Channels
 
 ## How I can check whether my server is reachable?
@@ -61,5 +63,8 @@ Genuine Channels compress the content being sent by default. So it tries to comp
 
 ## I need a XYZ feature! 
 
+Great, we'll accept your PRs.
+<!---
 Send me the description in the e-mail. If it is an interesting feature that could be useful for all of my customers, of course, I will implement it.
 If not, then we will try to find a reasonable approach or a workaround. I believe there is no anything impossible with Genuine Channels. 
+--->
