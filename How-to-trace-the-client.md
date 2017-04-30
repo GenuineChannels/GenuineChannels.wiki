@@ -1,4 +1,5 @@
 You can intercept connection established or connection closed events. But how to interlink them with your application?
+
 By [Dmitry Belikov](http://web.archive.org/web/20050213102134/http://www.genuinechannels.com:80/Content.aspx?id=26&type=1)
 
 In this article I will show how you can manage client-related data with Genuine Channels. Using Client Session is not always convenient. It holds on references and sometimes you certainly should know how to mark some data with a client unique identifier and be able to unmark it when that client gets disconnected. In this article I will try to show how you can mark any data with a client unique identifier, how to fetch this identifier in different cases. That is you will be able to use broad means and patterns such as weak referencing.
