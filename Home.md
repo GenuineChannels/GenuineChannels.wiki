@@ -43,6 +43,6 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 ### Basic Design
 
 * [How to trace the client](How-to-trace-the-client)
-* [.NET Remoting — Events. Events? Events!](.NET-Remoting-Events)
+* [.NET Remoting — Events. Events? Events!](Remoting-Events)
 * [IP Multicasting](IP-Multicasting)
 * [Pure Interface-Based Approach](Pure-Interface-Based-Approach)
