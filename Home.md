@@ -1,6 +1,6 @@
 [[/images/GenuineChannelsWebsiteHeader.png|Genuine Channels]]
 
-GenuineChannels is a complete .NET remoting package for clients behind NAT, Firewall, and proxy; guaranteed call timeout; and other conditions with unstable communications. With Genuine Channels, clients can detect whether the server was restarted; receive better options while hosting; and get compression, encryption, and SSPI support, as well as simplified event development and IP multicasting support (view [key features](Key-Features)).
+GenuineChannels is a complete .NET remoting package for clients behind NAT, Firewall, and proxy; guaranteed call timeout; and other conditions with unstable communications. With Genuine Channels, clients can detect whether the server was restarted; receive better options while hosting; and get compression, encryption, and SSPI support, as well as simplified event development and IP multicasting support.
 
 ## Feature highlights
 
@@ -29,6 +29,11 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 * [Security Session Demo](https://github.com/zyanfx/GenuineChannels/tree/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO) ([Description.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/WhyGenuineChannels/Security%20Session%20DEMO/Description.pdf))
 
 ## Articles
+
+### Overview
+
+* [Key features](Key-Features)
+* [Genuine Channels versus others](Genuine-Channels-versus-others)
 
 ### Solutions
 
