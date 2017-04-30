@@ -32,12 +32,17 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 ### Solutions
 
-* [.NET Remoting — Long-duration invocations](Long-duration-invocations) by D. Belikov
-* [Using the SharedMemory Channel with Windows Vista and above](SharedMemory-Channel) by H. Krause
+* [How to transfer huge volume of data](How-to-transfer-huge-volume-of-data)*
+* [How to transwer large DataSet](How-to-transwer-large-DataSet)*
+* [Lease Management](Lease-Management)*
+* [Long-duration invocations](Long-duration-invocations)
+* [Direct Exchange Manager](Direct-Exchange-Manager)*
+* [SSPI Kerberos Delegation](SSPI-Kerberos-Delegation)*
+* [Using the SharedMemory Channel with Windows Vista and above](SharedMemory-Channel)
 
 ### Basic Design
 
-* [How to trace the client](How-to-trace-the-client) by D. Belikov
-* [.NET Remoting — Events. Events? Events!](.NET-Remoting-Events) by D. Belikov
-* [IP Multicasting](IP-Multicasting) by D. Belikov
-* [Pure Interface-Based Approach](Pure-Interface-Based-Approach) by D. Belikov
+* [How to trace the client](How-to-trace-the-client)
+* [.NET Remoting — Events. Events? Events!](.NET-Remoting-Events)
+* [IP Multicasting](IP-Multicasting)
+* [Pure Interface-Based Approach](Pure-Interface-Based-Approach)
