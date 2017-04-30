@@ -1,5 +1,8 @@
 # .NET Remoting — Long-duration invocations
-By [Dmitry Belikov](https://www.codeproject.com/Articles/5162/NET-Remoting-Long-duration-invocations)
+
+>Sometimes server needs to perform lengthy calculations in reply to the client’s request. If such calls are rare or do not take too much time, it’s not a problem.
+>
+>By [Dmitry Belikov](https://www.codeproject.com/Articles/5162/NET-Remoting-Long-duration-invocations)
 
 ## Introduction
 
