@@ -1,6 +1,6 @@
-The following is a small sample of comments we have [received](http://web.archive.org/web/20080420171401/http://www.genuinechannels.com:80/Content.aspx?id=191&type=1) from our users. 
-If you want to add yours, feel free to file an issue to this Github repository.
+The following is a small sample of comments we have [received](http://web.archive.org/web/20080420171401/http://www.genuinechannels.com:80/Content.aspx?id=191&type=1) from our users.
 
+If you want to add yours, feel free to file an issue to this Github repository.
 
 >“I started with the trial version only to check if it solved my problem: singleton server blocking/serializing upon client request, with framework 1.0. It did solve my problem, executing each client request in a separate thread from the ThreadPool. So, I went ahead and purchased a license. It comes with full source code, and a few examples. It is/does much more than I needed, but I'm very pleased with the product. Besides, with the source code, it also works as a nice tutorial of how to build your own channels.”
 >#### Francisco A. Camargo
