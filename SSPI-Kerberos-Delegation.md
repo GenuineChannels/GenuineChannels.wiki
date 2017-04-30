@@ -2,13 +2,13 @@
 >
 >By [Dmitry Belikov](http://web.archive.org/web/20050210180414/http://www.genuinechannels.com:80/Content.aspx?id=113&type=1)
 
-Requirements
+## Requirements
 
 First of all, we are going to play a very amusing game called find-all-those-places-where-delegation-is-off. Sometimes it is a very time-consuming business since there are no good instruments that can show where the problem exactly is. The following list is not complete, but it should certainly help.
 
 Server’s user must have rights for delegation
 
-
+![pic01_big.gif](images/pic01_big.gif)
 
 The delegated user must not be considered as sensitive.
 
