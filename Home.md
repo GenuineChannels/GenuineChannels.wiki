@@ -36,8 +36,8 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 * [How to transwer large DataSet](How-to-transwer-large-DataSet)
 * [Lease Management](Lease-Management)
 * [Long-duration invocations](Long-duration-invocations)
-* [Direct Exchange Manager](Direct-Exchange-Manager)*
-* [SSPI Kerberos Delegation](SSPI-Kerberos-Delegation)*
+* [Direct Exchange Manager](Direct-Exchange-Manager)
+* [SSPI Kerberos Delegation](SSPI-Kerberos-Delegation)
 * [Using the SharedMemory Channel with Windows Vista and above](SharedMemory-Channel)
 
 ### Basic Design
