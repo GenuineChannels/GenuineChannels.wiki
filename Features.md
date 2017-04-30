@@ -72,8 +72,10 @@ All connection processors (GTCP, GHTTP, Shared Memory and IP Multicast) write do
 
 Each exception has unique identifier which greatly simplifies centralizing error processing or translating error messages to any language. All error messages are located at one file, so you can easily translate them to any language.
 
+<!---
 # Official TODO list for 2.x branch
 
 * QoS support
 * MSMQ channels
 * MSMQ broadcast channels
+--->
