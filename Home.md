@@ -32,10 +32,12 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 ### Overview
 
+* [About the project](About-the-project)
 * [Key features](Key-Features)
 * [Marketing bullshit](Key-Benefits)
 * [Genuine Channels versus others](Genuine-Channels-versus-others)
 * [Frequently Asked Questions](FAQ)
+* [Testimonials](Testimonials)
 
 ### Solutions
 
