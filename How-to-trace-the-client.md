@@ -4,9 +4,9 @@
 
 In this article I will show how you can manage client-related data with Genuine Channels. Using Client Session is not always convenient. It holds on references and sometimes you certainly should know how to mark some data with a client unique identifier and be able to unmark it when that client gets disconnected. In this article I will try to show how you can mark any data with a client unique identifier, how to fetch this identifier in different cases. That is you will be able to use broad means and patterns such as weak referencing.
 
-Suppose you have intercepted the **Belikov.GenuineChannels.DotNetRemotingLayer.GlobalEventContainer.GenuineChannelsGlobalEvent** event and clients call methods on your server’s objects. You want to trace the lifetime of a specific client. You want to mark the client while the connection is being established, retrieve and update this data when the client calls the method on servers' objects, retrieve and release this data during the disconnection of the client.
+Suppose you have intercepted the `GlobalEventContainer.GenuineChannelsGlobalEvent` event and clients call methods on your server’s objects. You want to trace the lifetime of a specific client. You want to mark the client while the connection is being established, retrieve and update this data when the client calls the method on servers' objects, retrieve and release this data during the disconnection of the client.
 
-You can download an example for Visual Studio 2002 from [here](samples/ClientSession.zip). Open the Server\Server.sln solution file and let us go through it.
+You can download an example for Visual Studio 2002 from [here](samples/ClientSession.zip). Open the `Server\Server.sln` solution file and let us go through it.
 
 The known layer is very simple. I declared [interfaces I worked with](Pure-Interface-Based-Approach).
 
@@ -52,11 +52,11 @@ public interface IChatRoom
 }
 ```
 
-The client class implements IChatClient and outputs received messages. It’s also simple.
+The client class implements `IChatClient` and outputs received messages. It’s also simple.
 
-The server keeps track of the clients. Please note that IChatRoom.SendMessage does not have the client nickname parameter, therefore the server will have to determine the client nickname on its own at run time.
+The server keeps track of the clients. Please note that `IChatRoom.SendMessage` does not have the client nickname parameter, therefore the server will have to determine the client nickname on its own at run time.
 
-Firstly, how the server processes GenuineChannels events:
+Firstly, how the server processes `GenuineChannels` events:
 
 ```c#
 namespace Server
@@ -135,7 +135,7 @@ namespace Server
 
 When a client connects, the server creates (or makes sure that it’s been already created) a client session. Genuine Channels have absolutely asynchronous design, thus the connection established event can come before or after the first call from that client is made. And you should not think that the session has not been created during the first call. It depends on threading and synchronization details, so you should be ready for this. Actually this is the only problem here, everything else is pretty simple.
 
-**You use GenuineUtility.FetchCurrentRemoteUri() to retrieve the client URI** during the processing of the invocation. **And you receive the client URI in the e.Url member** while processing the event. 
+You use `GenuineUtility.FetchCurrentRemoteUri()` to retrieve the client URI during the processing of the invocation. And you receive the client URI in the `e.Url` member while processing the event. 
 
 In my implementation the server stores the client nickname in the session when the  client logs on:
 
