@@ -428,7 +428,8 @@ this.IThirdParty.ReleaseSecurityContext(keyName);
 
 // set the new delegated security session
 KeyProvider_SspiClient keyProvider_SspiClient = 
-  (KeyProvider_SspiClient) iTransportContext.IKeyStore.GetKey(keyName); keyProvider_SspiClient.DelegatedContext = currentServerSspiSession;
+  (KeyProvider_SspiClient) iTransportContext.IKeyStore.GetKey(keyName);
+keyProvider_SspiClient.DelegatedContext = currentServerSspiSession;
 
 // any call made under Security Key Provider with the name "keyName"
 // will establish a new Security Session delegating a user
