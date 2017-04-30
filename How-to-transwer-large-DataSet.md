@@ -2,9 +2,9 @@
 >
 >By [Dmitry Belikov](http://web.archive.org/web/20050213103059/http://www.genuinechannels.com:80/Content.aspx?id=24&type=1)
 
-I would divide all DataSets being transferred into two broad categories: DataSets that contain changes and DataSets that contain plain data.
+I would divide all `DataSets` being transferred into two broad categories: `DataSets` that contain changes and `DataSets` that contain plain data.
 
-If you need to send a DataSet with changes, then obtain the DataSet via the DataSet.GetChanges method and send it directly. Such DataSets are usually small and it will not cause any problems. Or, if it is huge, serialize it into a stream and read my [previous article](How-to-transfer-huge-volume-of-data).
+If you need to send a `DataSet` with changes, then obtain the `DataSet` via the `DataSet.GetChanges` method and send it directly. Such `DataSets` are usually small and it will not cause any problems. Or, if it is huge, serialize it into a stream and read my [previous article](How-to-transfer-huge-volume-of-data).
 
 Here I will try to show the efficient way of sending really huge `DataSets` with plain data. Suppose you need to send about 3000 rows. You fill it up and call the `DataSet.AcceptChanges` method. Also add here the mandatory requirement to service several clients concurrently without decreasing the performance and you will understand my feelings when several of my customers started experiencing this problem. :-)
 
@@ -98,9 +98,9 @@ Console.WriteLine("Press ENTER to exit.");
 Console.ReadLine();
 ```
 
-In the first case I showed how .NET Remoting would behave if you sent the DataSet as a parameter (or return it as a result).
+In the first case I showed how .NET Remoting would behave if you sent the `DataSet` as a parameter (or return it as a result).
 
-In the second case I sent the DataSet structure and its XML content separately.
+In the second case I sent the `DataSet` structure and its XML content separately.
 
 Of course, the second approach is faster. Usually 8 seconds vs 5.7 seconds on my machine.
 
@@ -163,7 +163,7 @@ public class SmartStringProvider : MarshalByRefObject, IPartStringProvider
 }
 ```
 
-The server returns the DataSet containing the structure and the XML content provider.
+The server returns the `DataSet` containing the structure and the XML content provider.
 
 ```c#
 public static IPartStringProvider GetMyDataHandler(out DataSet dataSetWithSchema)
