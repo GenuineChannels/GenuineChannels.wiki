@@ -32,8 +32,8 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 ### Solutions
 
-* [How to transfer huge volume of data](How-to-transfer-huge-volume-of-data)*
-* [How to transwer large DataSet](How-to-transwer-large-DataSet)*
+* [How to transfer huge volume of data](How-to-transfer-huge-volume-of-data)
+* [How to transwer large DataSet](How-to-transwer-large-DataSet)
 * [Lease Management](Lease-Management)*
 * [Long-duration invocations](Long-duration-invocations)
 * [Direct Exchange Manager](Direct-Exchange-Manager)*
