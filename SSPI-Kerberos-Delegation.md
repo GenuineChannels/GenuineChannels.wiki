@@ -66,9 +66,7 @@ net time /setsntp:AddressOfYourDomainServer
 
 Please download the demo sample [here](samples/HowToUseKerberos.GTCP.zip). This solution contains Client, Server and Second Server applications.
 
-![pic06_big.gif](images/pic06_big.gif)
-
-[Click to enlarge](images/pic06_b.gif)...
+![pic06_b.gif](images/pic06_b.gif)
 
 A Client application is to connect to an intermediate server called “Server”. Server delegates the established security context to the second server called “Second Server”.
 
@@ -213,9 +211,7 @@ public string SendMessage(string message)
 
 Now that we have received a session ticket from the client, we need to delegate it to the Second Server application. That is we want to act as a client.
 
-![pic08_big.gif](images/pic08_big.gif)
-
-[Click to enlarge](images/pic08_b.gif)...
+![pic08_b.gif](images/pic08_b.gif)
 
 The main problem here is that we need to delegate several security contexts. We have to create a separate Key Provider for every security session. We have to release all resources straight after client disconnection. To solve this, Server creates SSPI Client Key Provider with a unique name for every client and asks Second Server to do the same.
 Let us examine what is happening inside `Server.ChatRoom.SendMessage`.
