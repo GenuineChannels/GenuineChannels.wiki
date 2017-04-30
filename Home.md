@@ -9,8 +9,8 @@ Besides offering steady connections in any environment thanks to configurable re
 Genuine Channels is intended mainly for .NET developers who would like to save time by utilizing much improved .NET channels when developing client-server solutions. Much care is taken about reliable server side performance, which to mention, can operate outside IIS. This includes predictable and customizable invocation times, automatic connection re-establishing, decreased bandwidth with several messages sent in one packet via GHTTP channels and reduced server loads thanks to IP multicast feature. Genuine Channels broadcast engine allows for advanced events management in distributed applications, while built-in GUI-render engine allows for displaying network usage stats in real time.
 
 ## Getting started
-* [Programming Guide](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/Programming%20Guide.pdf)
-* [Debugging Guide](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/Debugging%20Guide.pdf)
+* [Programming Guide.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/Programming%20Guide.pdf)
+* [Debugging Guide.pdf](https://github.com/zyanfx/GenuineChannels/blob/master/Genuine%20Channels/Debugging%20Guide.pdf)
 * [Download GenuineChannels API Reference (CHM)](https://github.com/zyanfx/GenuineChannels/raw/master/Genuine%20Channels/GenuineChannelsReference.chm)
 
 ## Gist samples
@@ -34,7 +34,7 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 
 * [How to transfer huge volume of data](How-to-transfer-huge-volume-of-data)
 * [How to transwer large DataSet](How-to-transwer-large-DataSet)
-* [Lease Management](Lease-Management)*
+* [Lease Management](Lease-Management)
 * [Long-duration invocations](Long-duration-invocations)
 * [Direct Exchange Manager](Direct-Exchange-Manager)*
 * [SSPI Kerberos Delegation](SSPI-Kerberos-Delegation)*
