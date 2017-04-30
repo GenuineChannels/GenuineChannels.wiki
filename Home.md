@@ -33,6 +33,7 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 ### Overview
 
 * [Key features](Key-Features)
+* [Key benefits](Key-Benefits)
 * [Genuine Channels versus others](Genuine-Channels-versus-others)
 
 ### Solutions
