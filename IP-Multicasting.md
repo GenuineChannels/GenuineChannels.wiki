@@ -1,6 +1,6 @@
-Scalability, fault tolerance, robustness, and easy of setup. Are there any possible problems?
-
-By [Dmitry Belikov](http://web.archive.org/web/20050215022742/http://www.genuinechannels.com:80/Content.aspx?id=73&type=1)
+>Scalability, fault tolerance, robustness, and easy of setup. Are there any possible problems?
+>
+>By [Dmitry Belikov](http://web.archive.org/web/20050215022742/http://www.genuinechannels.com:80/Content.aspx?id=73&type=1)
 
 Today we’ll speak about **IP multicasting**. It’s a very important extension of the IP protocol providing unique services. You can find more about **IP multicasting** benefits [here](Why-Genuine-Channels).
 
