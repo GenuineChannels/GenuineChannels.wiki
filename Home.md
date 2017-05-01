@@ -39,6 +39,13 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 * [Frequently Asked Questions](FAQ)
 * [Testimonials](Testimonials)
 
+### Basic Design
+
+* [How to trace the client](How-to-trace-the-client)
+* [.NET Remoting — Events. Events? Events!](Remoting-Events)
+* [IP Multicasting](IP-Multicasting)
+* [Pure Interface-Based Approach](Pure-Interface-Based-Approach)
+
 ### Solutions
 
 * [How to transfer huge volume of data](How-to-transfer-huge-volume-of-data)
@@ -48,10 +55,3 @@ Genuine Channels is intended mainly for .NET developers who would like to save t
 * [Direct Exchange Manager](Direct-Exchange-Manager)
 * [SSPI Kerberos Delegation](SSPI-Kerberos-Delegation)
 * [Using the SharedMemory Channel with Windows Vista and above](SharedMemory-Channel)
-
-### Basic Design
-
-* [How to trace the client](How-to-trace-the-client)
-* [.NET Remoting — Events. Events? Events!](Remoting-Events)
-* [IP Multicasting](IP-Multicasting)
-* [Pure Interface-Based Approach](Pure-Interface-Based-Approach)

@@ -1,5 +1,32 @@
 By [Dmitry Belikov](http://web.archive.org/web/20051216210801/http://www.genuinechannels.com:80/Content.aspx?id=162&type=1)
 
+# Genuine Channels Is...
+
+What is Genuine Channels? The answer is both simple and complex. Simple, because Genuine Channels is a solution that can save you about 1000 man-hours or more than $50,000. Complex, because it depends on who you are.
+
+[[images/main.gif]]
+
+For Team Managers and Software Architects, Genuine Channels can serve as a reliable middleware framework combining the performance of socket-based solutions, the convenience of .Net Remoting, and the reach functionality of Web Services. 
+
+For Developer, Genuine Channels is a comprehensive toolset which noticeably simplifies and accelerates the development of robust .Net Remoting applications. 
+
+For Students and Beginner, Genuine Channels provides an easy-to-use guide for designing, developing, debugging, and deploying distributed software.
+
+## Key benefits
+
+1. Genuine Channels provides accessibility for clients behind NAT, firewalls and web-proxies. 
+2. Genuine Channels lets you build event-driven, distributed applications with broadcasting, recipient filtering, and IP Multicasting.
+3. Genuine Channels has the Shared Memory Channel, which is the fastest way to communicate with a remote host on the same computer.
+4. Genuine Channels allows you to monitor a connection state and react to network events. 
+5. For managing invocations, Genuine Channels offers reach tools such as compression, timeouts, and connection patterns. 
+6. Genuine Channels increases network exchange performance by using the Persistence Connection Scheme. 
+7. Genuine Channels provides high-end Security Capabilities such as authorization, authentication, and encryption.
+8. Genuine Channels has a comprehensive toolset for gathering and managing information about the remote host. 
+9. Genuine Channels offers true asynchronous .Net Remoting with different modes of Thread Pool usage. 
+10. Genuine Channels gives you advanced logging capabilities and greatly simplifies debugging and deploying of distributed applications. 
+11. Genuine Channels contains a complete set of documents explaining different strategies and approaches useful in designing, implementing, and supporting client-server software.
+12. Genuine Channels has a prompt and highly qualified support staff.
+
 ## Benefit #1
 
 [[images/bad_1.gif]]
