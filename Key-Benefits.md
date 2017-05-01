@@ -12,7 +12,7 @@ What is Genuine Channels? The answer is both simple and complex. Simple, because
 
 * For Students and Beginner, Genuine Channels provides an easy-to-use guide for designing, developing, debugging, and deploying distributed software.
 
-## Key benefits
+# Key benefits
 
 1. Genuine Channels provides accessibility for clients behind NAT, firewalls and web-proxies. 
 2. Genuine Channels lets you build event-driven, distributed applications with broadcasting, recipient filtering, and IP Multicasting.
