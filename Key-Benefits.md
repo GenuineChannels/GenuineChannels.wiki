@@ -6,11 +6,11 @@ What is Genuine Channels? The answer is both simple and complex. Simple, because
 
 [[images/main.gif]]
 
-For Team Managers and Software Architects, Genuine Channels can serve as a reliable middleware framework combining the performance of socket-based solutions, the convenience of .Net Remoting, and the reach functionality of Web Services. 
+* For Team Managers and Software Architects, Genuine Channels can serve as a reliable middleware framework combining the performance of socket-based solutions, the convenience of .Net Remoting, and the reach functionality of Web Services. 
 
-For Developer, Genuine Channels is a comprehensive toolset which noticeably simplifies and accelerates the development of robust .Net Remoting applications. 
+* For Developer, Genuine Channels is a comprehensive toolset which noticeably simplifies and accelerates the development of robust .Net Remoting applications. 
 
-For Students and Beginner, Genuine Channels provides an easy-to-use guide for designing, developing, debugging, and deploying distributed software.
+* For Students and Beginner, Genuine Channels provides an easy-to-use guide for designing, developing, debugging, and deploying distributed software.
 
 ## Key benefits
 
