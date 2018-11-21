@@ -61,6 +61,64 @@ Take a look though the Queuing section in Programming Guide for more details.
 
 Genuine Channels compress the content being sent by default. So it tries to compress 1/2/3 megabytes during the sending and, of course, it takes a lot of CPU, memory and time resources. You can switch off the compression either via forcing compressionless Security Session, or specifying Compression="false" channel's parameter. 
 
+## What about FIPS compatibility?
+
+Asked by [**michelstlouis**](https://github.com/michelstlouis): When FIPS is enabled on Windows 10, the communication stops. [Is FIPS supported](https://github.com/zyanfx/GenuineChannels/issues/8)?
+
+>FIPS (Federal Information Processing Standards) are a set of standards that describe document processing, encryption algorithms and other information technology standards for use within non-military government agencies and by government contractors and vendors who work with the agencies (from [https://whatis.techtarget.com/definition/FIPS-Federal-Information-Processing-Standards](https://whatis.techtarget.com/definition/FIPS-Federal-Information-Processing-Standards))
+
+Answered by [**netsrotr**](https://github.com/netsrotr): We had the problem in the past (years ago, sorry). But as I remember it depends on the used security algorithms you use for GC communication encryption. We use `GC.SecuritySessionServices` with `SSPI.SspiFeatureFlags.None` / `SSPI.SupportedSspiPackages.Negotiate` to encrypt the important parts of communication and have no problems with FIPS compliance. Here same code snippets that might help you.
+
+Helper functions somewhere in a static class that returns as a wrapper for calls to a remove server object:
+
+```c#
+public static IDisposable SecurityContextKeeper()
+{
+  if (!IsWebProcessEnvironment)
+  {
+    // server is IRemotable/MarshalByRefObject
+    return GenuineChannelsHelper.SecurityContextKeeper(server); 
+  }
+  return new SimpleDisposable();
+}
+```
+Used to call this way:
+
+```c#
+public static T SafeAndSecureRemoteFunctionCall<T>(Func<T> remoteFunc)
+{
+  if (remoteFunc == null)
+    throw new ArgumentNullException("remoteFunc");
+
+  try
+  {
+    using (SecurityContextKeeper())
+    {
+      return remoteFunc();
+    }
+  }
+  catch (Exception ex)
+  {
+    // may throw, if it was a communication failure:
+    ServiceCommunicationException.AnalyzeAndThrow(ex, FriendlyServiceNameAndUri, IsRemotingActive);
+    throw; // if not yet thrown
+  }
+}
+```
+and  GenuineChannelsHelper.cs:
+```c#
+public static IDisposable SecurityContextKeeper(IRemotableComponentBase service)
+{
+  if (RemotingServices.IsTransparentProxy(service))
+  {
+    return new SecurityContextKeeper(new SecuritySessionParameters(
+      SESSecurityKeyProviderName,
+      SecuritySessionAttributes.EnableCompression, // we do that always
+      TimeSpan.MinValue));
+  }
+  return new SimpleDisposable();
+}
+```
 ## I need a XYZ feature! 
 
 Great, we'll accept your PRs.
