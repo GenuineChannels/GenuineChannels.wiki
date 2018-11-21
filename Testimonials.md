@@ -11,9 +11,6 @@ If you want to add yours, feel free to file an issue to this Github repository.
 >We expect Genuine Channels to solve many of our .NET remoting problems without having to re-write massive portions of our code. Plus, we get a lot of added functionality as a bonus!
 >#### Ken Kolda
 
->I am VERY pleased with the stability, robustness, flexibility and amount of thought that has come with your controls. Our rollout was simple and successful and being as complex as it is I don't think we could have achieved this level of professionalism in 6 months what we accomplished in 2 weeks with Genuine Channels.
->#### Grahem Cuthbertson
-
 >Genuine Channels are not going to make the things simpler. But they are really useful to extend (and fill the gaps) in the remoting implementation in .Net. I personally have never said sorry for buying GC. And I have received really good support.
 >#### Sunny
 
